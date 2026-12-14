@@ -1,7 +1,7 @@
 %global goipath github.com/AdguardTeam/dnsproxy
 
 Name:           dnsproxy
-Version:        0.86.0
+Version:        0.87.1
 Release:        1%{?dist}
 Summary:        DNS proxy with support for encrypted DNS protocols
 
@@ -63,6 +63,9 @@ test_packages="$(go list ./... | grep -Ev '^%{goipath}/(proxy|upstream)$')"
 %{_bindir}/%{name}
 
 %changelog
+* Mon Dec 14 2026 Christopher Eby <kreed@kreed.org> - 0.87.1-1
+- Update to dnsproxy 0.87.1
+
 * Mon Nov 09 2026 Christopher Eby <kreed@kreed.org> - 0.86.0-1
 - Update to dnsproxy 0.86.0
 
